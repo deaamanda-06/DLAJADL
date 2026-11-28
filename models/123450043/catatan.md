@@ -41,3 +41,54 @@ Belum dilakukan. Direncanakan pada tahap eksperimen berikutnya.
 
 ## Hasil 3 Seed
 Belum dilakukan. Menunggu data primer dan konfigurasi akhir.
+
+## Eksperimen Data Primer Berbasis Blok - Issue #18
+
+Implementasi terbaru menggunakan run_blok.py dengan
+dataset acuan hasil penyelesaian Issue #5.
+
+Konfigurasi aktual:
+
+- Arsitektur: Bidirectional GRU
+- Input: RGB 224 x 224
+- Average pooling: 4 x 4
+- Timestep: 56
+- Fitur per timestep: 168
+- Hidden size: 64
+- Dropout: 0.2
+- Optimizer: Adam
+- Learning rate: 0.001
+- Loss: SmoothL1Loss
+- Epoch: 30
+- Batch size: 16
+- Seed: 1
+- Pemilihan hasil: MAE validasi terendah
+- Normalisasi: statistik data training
+- Satuan prediksi: mm
+
+Dataset:
+
+- Data hash: 417c70ad079cdb5a
+- Train: 125 frame
+- Validation: 123 frame
+- Test dievaluasi: 0 frame
+
+Hasil validasi:
+
+- MAE: 10.963981 mm
+- RMSE: 15.235911 mm
+- R2: 0.712466
+- Durasi: 25.3 detik
+- Penurunan MAE terhadap baseline: 55.99%
+
+Hasil penghitungan ulang dari pred_val.npy
+sesuai dengan seluruh nilai pada metrics.json.
+
+Artefak eksperimen primer berbasis blok berada
+di results/123450043/blok_mm/.
+
+Konfigurasi dan hasil yang ditulis pada bagian
+sebelumnya merupakan catatan eksperimen historis.
+
+Bukti pemeriksaan:
+reports/issue18_validasi_rnn.md
