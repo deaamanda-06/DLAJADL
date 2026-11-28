@@ -1,0 +1,79 @@
+{
+  "metode": "Ridge Regression",
+  "data_hash": "417c70ad079cdb5a",
+  "satuan_target": "mm",
+  "jumlah_fitur": 1008,
+  "jumlah_train": 125,
+  "jumlah_validation": 123,
+  "jumlah_grup_train": 25,
+  "cross_validation": "GroupKFold",
+  "n_splits": 5,
+  "scoring": "neg_mean_absolute_error",
+  "alpha_terpilih": 1.0,
+  "cv_mae_train_mm": 21.04375112915039,
+  "mae_tebak_mean_mm": 24.9941463470459,
+  "mae_tebak_median_mm": 25.162601470947266,
+  "rentang_prediksi_mm": [
+    8.516338348388672,
+    99.48941802978516
+  ],
+  "std_prediksi_mm": 15.380621910095215,
+  "cv_results": [
+    {
+      "alpha": 1.0,
+      "mean_mae_mm": 21.04375112915039,
+      "std_mae_mm": 7.671596480792067
+    },
+    {
+      "alpha": 3.1622776601683795,
+      "mean_mae_mm": 22.528180435180666,
+      "std_mae_mm": 9.106544644839726
+    },
+    {
+      "alpha": 10.0,
+      "mean_mae_mm": 24.78017665100098,
+      "std_mae_mm": 12.250098165073458
+    },
+    {
+      "alpha": 31.622776601683793,
+      "mean_mae_mm": 27.27276774597168,
+      "std_mae_mm": 16.09932244779884
+    },
+    {
+      "alpha": 100.0,
+      "mean_mae_mm": 28.844032272338872,
+      "std_mae_mm": 17.7401885849741
+    },
+    {
+      "alpha": 316.22776601683796,
+      "mean_mae_mm": 27.85353500366211,
+      "std_mae_mm": 15.319431886235778
+    },
+    {
+      "alpha": 1000.0,
+      "mean_mae_mm": 25.67997624206543,
+      "std_mae_mm": 10.97173767965349
+    },
+    {
+      "alpha": 3162.2776601683795,
+      "mean_mae_mm": 23.53440963745117,
+      "std_mae_mm": 8.636627444278862
+    },
+    {
+      "alpha": 10000.0,
+      "mean_mae_mm": 22.591824157714843,
+      "std_mae_mm": 8.439291559570071
+    },
+    {
+      "alpha": 31622.776601683792,
+      "mean_mae_mm": 22.303330352783203,
+      "std_mae_mm": 8.708344728689305
+    },
+    {
+      "alpha": 100000.0,
+      "mean_mae_mm": 22.067769897460938,
+      "std_mae_mm": 8.914002732520546
+    }
+  ],
+  "test_digunakan": false
+}
