@@ -25,3 +25,5 @@ Satu baris per pemakaian AI yang bermakna (ChatGPT, Claude, Copilot, Bravais, da
 | 2026-11-29 | 123450047 | Claude | Menyusun langkah commit, PR| Menyesuaikan isi dengan hasil sebenarnya dan lokasi berkas tim |
 
 | 2026-12-06 | 123450043 | ChatGPT | Penyempurnaan BiGRU, ablation M0/M1 dan S0/S1, otomatisasi tiga seed pada Tugas #21 | Menggunakan arsitektur dan dataset Sprint 1, memperbaiki nama kolom kondisi_no berdasarkan index.csv, menjalankan eksperimen lokal, serta memilih S0 berdasarkan hasil MAE validation aktual. |
+
+| 2026-12-06 | 123450043 | ChatGPT | Implementasi ablation N0/N1, pemeriksaan hash dan otomatisasi tiga seed pembanding non-DL pada Tugas #23 | Menyesuaikan pemeriksaan hash index dengan JSON kanonis pada pemotong_blok.py, mempertahankan dataset asli, menjalankan eksperimen lokal dan memilih Random Forest berdasarkan MAE validation aktual. |

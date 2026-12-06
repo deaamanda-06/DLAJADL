@@ -1,0 +1,96 @@
+{
+  "ablation": [
+    {
+      "model": "baseline",
+      "variant": "N0",
+      "seed": 1,
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 0.026634,
+      "metrik": {
+        "val_mae": 25.00930686350951,
+        "val_mae_kondisi": 24.817037606844533,
+        "val_rmse": 28.453993257254226,
+        "val_r2": -0.0028580544361995752
+      }
+    },
+    {
+      "model": "baseline",
+      "variant": "N1",
+      "seed": 1,
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 0.691519,
+      "metrik": {
+        "val_mae": 20.774065040650406,
+        "val_mae_kondisi": 20.524080000000005,
+        "val_rmse": 27.520888578134272,
+        "val_r2": 0.06183781759098994
+      }
+    }
+  ],
+  "final": [
+    {
+      "model": "baseline",
+      "variant": "N1",
+      "seed": 1,
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 0.691519,
+      "metrik": {
+        "val_mae": 20.774065040650406,
+        "val_mae_kondisi": 20.524080000000005,
+        "val_rmse": 27.520888578134272,
+        "val_r2": 0.06183781759098994
+      }
+    },
+    {
+      "model": "baseline",
+      "variant": "N1",
+      "seed": 2,
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 0.724173,
+      "metrik": {
+        "val_mae": 21.39585365853659,
+        "val_mae_kondisi": 21.08068,
+        "val_rmse": 28.01341802477688,
+        "val_r2": 0.02795757021871681
+      }
+    },
+    {
+      "model": "baseline",
+      "variant": "N1",
+      "seed": 3,
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 0.73772,
+      "metrik": {
+        "val_mae": 21.54617886178862,
+        "val_mae_kondisi": 21.274659999999997,
+        "val_rmse": 28.32335429242066,
+        "val_r2": 0.006329519534173156
+      }
+    }
+  ],
+  "statistik": {
+    "val_mae": {
+      "mean": 21.23869918699187,
+      "sd": 0.4093447008854981
+    },
+    "val_mae_kondisi": {
+      "mean": 20.95980666666667,
+      "sd": 0.3896156518074324
+    }
+  }
+}

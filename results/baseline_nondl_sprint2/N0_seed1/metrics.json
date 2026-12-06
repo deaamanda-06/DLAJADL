@@ -1,0 +1,16 @@
+{
+  "model": "baseline",
+  "variant": "N0",
+  "seed": 1,
+  "data_hash": "417c70ad079cdb5a",
+  "perangkat": "cpu laptop",
+  "n_val": 123,
+  "n_test": 0,
+  "durasi_detik": 0.026634,
+  "metrik": {
+    "val_mae": 25.00930686350951,
+    "val_mae_kondisi": 24.817037606844533,
+    "val_rmse": 28.453993257254226,
+    "val_r2": -0.0028580544361995752
+  }
+}
