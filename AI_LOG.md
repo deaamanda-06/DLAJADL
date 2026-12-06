@@ -23,3 +23,5 @@ Satu baris per pemakaian AI yang bermakna (ChatGPT, Claude, Copilot, Bravais, da
 | 2026-11-29 | 123450043 | ChatGPT | audit kelengkapan kartu sprint berdasarkan perubahan penilaian capstone | memverifikasi kandidat tautan menggunakan git ls-tree origin/main, memilih file bukti yang tersedia, dan memperbarui kolom Tautan kartu DSWorkbench tanpa mengubah riwayat status |
 | 2026-11-29 | 123450043 | Bravais | konsultasi lokasi dan mekanisme pengisian AI Log individu di DSWorkbench | tidak menggunakan jawaban sebagai ketentuan resmi karena Bravais belum menemukan panduan terbaru; pemeriksaan dilanjutkan melalui pengumuman penilaian dan AI_LOG.md repository |
 | 2026-11-29 | 123450047 | Claude | Menyusun langkah commit, PR| Menyesuaikan isi dengan hasil sebenarnya dan lokasi berkas tim |
+
+| 2026-12-06 | 123450043 | ChatGPT | Penyempurnaan BiGRU, ablation M0/M1 dan S0/S1, otomatisasi tiga seed pada Tugas #21 | Menggunakan arsitektur dan dataset Sprint 1, memperbaiki nama kolom kondisi_no berdasarkan index.csv, menjalankan eksperimen lokal, serta memilih S0 berdasarkan hasil MAE validation aktual. |

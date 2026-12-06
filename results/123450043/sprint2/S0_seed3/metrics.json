@@ -1,0 +1,17 @@
+{
+  "model": "rnn",
+  "seed": 3,
+  "data_hash": "417c70ad079cdb5a",
+  "perangkat": "cpu laptop",
+  "n_val": 123,
+  "n_test": 0,
+  "durasi_detik": 18.57,
+  "metrik": {
+    "val_mae": 11.965049743652344,
+    "val_mae_kondisi": 11.580630645751953,
+    "val_rmse": 16.86252784729004,
+    "val_r2": 0.647792747483672
+  },
+  "augmentasi": false,
+  "epoch_terbaik": 12
+}
