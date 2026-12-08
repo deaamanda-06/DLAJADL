@@ -23,6 +23,13 @@ B"); bedakan fakta eksperimen, interpretasi, dan dugaan.
 Model mana yang layak untuk anggaran komputasi ini, dengan alasan dari bukti dan batas
 berlakunya.
 
+### Purwarupa B-min (Jalur Terpilih untuk Inferensi Meja)
+- **Jalur terpilih:** **RNN BiGRU (`models/123450043/`, varian `S0`)** diekspor ke `results/purwarupa/model_terpilih.onnx` (skrip ekspor: `ekspor_onnx.py`, skrip inferensi: `inferensi.py`).
+- **Alasan pemilihan (akurasi + latensi/ukuran):**
+  - **Akurasi:** Pada data acuan Sprint 2 (`data/cropped_blok_mm/dataset.npz`, `data_hash: 417c70ad079cdb5a`), BiGRU `S0` mencapai `val_mae = 11.7722 ± 0.7311 mm` (`val_mae_kondisi = 11.4924 ± 0.6487 mm`) dari 3 seed — menurunkan MAE kondisi **45.17%** dibanding pembanding non-DL `N1` (`20.9598 ± 0.3896 mm`), dan hanya terpaut `~0.70 mm` dari jalur TL ResNet-18 (`10.7959 ± 0.5607 mm`).
+  - **Ukuran & Latensi:** Berkas ONNX BiGRU hanya berukuran **355.35 KB** (jauh lebih ringan dibanding ResNet-18 yang ~42–43 MB) dengan latensi inferensi CPU **0.694 ms** per bingkai ROI `224×224` (ONNX Runtime `CPUExecutionProvider`), jauh di bawah anggaran interval kamera meja (`500 ms`).
+- **Batas berlaku:** Model dilatih pada Blok 1 (`0.0–84.0 mm`), sehingga prediksi pada tinggi ekstrem (`0 mm` dan `98 mm` di Blok 2) mengalami galat lebih besar (~24–27 mm) karena keterbatasan sampel ekstrem di data latih.
+
 ## Pembagian kerja
 | Anggota | NIM | Jalur | Tugas sampingan | Bagian laporan yang ditulis |
 |---|---|---|---|---|
