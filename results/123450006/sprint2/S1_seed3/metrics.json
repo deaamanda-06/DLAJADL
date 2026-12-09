@@ -1,0 +1,19 @@
+{
+  "model": "cnn",
+  "varian": "S1_aug_wd",
+  "augmentasi_dan_wd": true,
+  "weight_decay": 0.001,
+  "seed": 3,
+  "epoch_terbaik": 22,
+  "data_hash": "7a686d122351ef52",
+  "perangkat": "cpu laptop",
+  "n_val": 123,
+  "n_test": 0,
+  "durasi_detik": 625.191,
+  "metrik": {
+    "val_mae": 12.233098,
+    "val_mae_kondisi": 12.013328,
+    "val_rmse": 17.833792,
+    "val_r2": 0.606051
+  }
+}
