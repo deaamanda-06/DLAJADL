@@ -2,7 +2,13 @@
   "metrik": {
     "val_rmse": 18.34449,
     "val_mae": 12.81834,
-    "val_r2": 0.583165
+    "val_r2": 0.583165,
+    "val_mae_m0_bingkai": 12.81834,
+    "val_mae_m1_kondisi": 12.599705,
+    "val_mae_m0_mean_3seed": 13.498787,
+    "val_mae_m0_std_3seed": 2.884494,
+    "val_mae_m1_mean_3seed": 13.359827,
+    "val_mae_m1_std_3seed": 2.866446
   },
   "seed": 1,
   "data_hash": "417c70ad079cdb5a",
@@ -10,6 +16,89 @@
   "model": "trf",
   "n_val": 123,
   "n_test": 0,
-  "durasi_detik": 153.8,
-  "satuan_target": "mm"
+  "durasi_detik": 258.5,
+  "satuan_target": "mm",
+  "konfigurasi_akhir": "S0 (Tanpa augmentasi)",
+  "ablation_seed1": {
+    "S0_tanpa_augmentasi": {
+      "seed": 1,
+      "augment": false,
+      "epoch_terbaik": 20,
+      "val_mae_m0": 12.81834,
+      "val_mae_m1_kondisi": 12.599705,
+      "val_rmse": 18.34449,
+      "val_r2": 0.583165,
+      "n_val_frame": 123,
+      "n_val_kondisi": 25,
+      "durasi_detik": 100.26
+    },
+    "S1_augmentasi_geser_horizontal": {
+      "seed": 1,
+      "augment": true,
+      "epoch_terbaik": 13,
+      "val_mae_m0": 13.774196,
+      "val_mae_m1_kondisi": 13.566877,
+      "val_rmse": 18.343063,
+      "val_r2": 0.58323,
+      "n_val_frame": 123,
+      "n_val_kondisi": 25,
+      "durasi_detik": 102.33
+    }
+  },
+  "hasil_3_seed": [
+    {
+      "seed": 1,
+      "augment": false,
+      "epoch_terbaik": 20,
+      "val_mae_m0": 12.81834,
+      "val_mae_m1_kondisi": 12.599705,
+      "val_rmse": 18.34449,
+      "val_r2": 0.583165,
+      "n_val_frame": 123,
+      "n_val_kondisi": 25,
+      "durasi_detik": 100.26
+    },
+    {
+      "seed": 2,
+      "augment": false,
+      "epoch_terbaik": 10,
+      "val_mae_m0": 16.662669,
+      "val_mae_m1_kondisi": 16.529722,
+      "val_rmse": 23.346339,
+      "val_r2": 0.324865,
+      "n_val_frame": 123,
+      "n_val_kondisi": 25,
+      "durasi_detik": 78.71
+    },
+    {
+      "seed": 3,
+      "augment": false,
+      "epoch_terbaik": 29,
+      "val_mae_m0": 11.015351,
+      "val_mae_m1_kondisi": 10.950055,
+      "val_rmse": 14.183946,
+      "val_r2": 0.7508,
+      "n_val_frame": 123,
+      "n_val_kondisi": 25,
+      "durasi_detik": 79.54
+    }
+  ],
+  "ringkasan_3_seed": {
+    "val_mae_m0_bingkai": {
+      "mean": 13.498787,
+      "std": 2.884494
+    },
+    "val_mae_m1_kondisi": {
+      "mean": 13.359827,
+      "std": 2.866446
+    },
+    "val_rmse": {
+      "mean": 18.624925,
+      "std": 4.587629
+    },
+    "val_r2": {
+      "mean": 0.552943,
+      "std": 0.21457
+    }
+  }
 }
