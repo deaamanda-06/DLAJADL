@@ -1,0 +1,116 @@
+{
+  "nim": "123450038",
+  "model": "tl (ResNet-18)",
+  "data_hash": "417c70ad079cdb5a",
+  "varian_terpilih": "T1",
+  "ablation": [
+    {
+      "metrik": {
+        "val_rmse": 19.052838,
+        "val_mae": 14.515764,
+        "val_mae_kondisi": 14.306209,
+        "val_r2": 0.550352
+      },
+      "seed": 1,
+      "varian": "T0",
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "model": "tl",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 270.394
+    },
+    {
+      "metrik": {
+        "val_rmse": 15.903851,
+        "val_mae": 11.258918,
+        "val_mae_kondisi": 10.961715,
+        "val_r2": 0.686702
+      },
+      "seed": 1,
+      "varian": "T1",
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "model": "tl",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 218.505
+    },
+    {
+      "metrik": {
+        "val_rmse": 17.158836,
+        "val_mae": 11.617191,
+        "val_mae_kondisi": 11.440853,
+        "val_r2": 0.635306
+      },
+      "seed": 1,
+      "varian": "T2",
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "model": "tl",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 244.037
+    }
+  ],
+  "konfigurasi_akhir_3seed": [
+    {
+      "metrik": {
+        "val_rmse": 15.903851,
+        "val_mae": 11.258918,
+        "val_mae_kondisi": 10.961715,
+        "val_r2": 0.686702
+      },
+      "seed": 1,
+      "varian": "T1",
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "model": "tl",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 218.505
+    },
+    {
+      "metrik": {
+        "val_rmse": 15.87931,
+        "val_mae": 10.400177,
+        "val_mae_kondisi": 10.171029,
+        "val_r2": 0.687668
+      },
+      "seed": 2,
+      "varian": "T1",
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "model": "tl",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 294.869
+    },
+    {
+      "metrik": {
+        "val_rmse": 15.617621,
+        "val_mae": 11.523959,
+        "val_mae_kondisi": 11.255084,
+        "val_r2": 0.697878
+      },
+      "seed": 3,
+      "varian": "T1",
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "model": "tl",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 369.987
+    }
+  ],
+  "ringkasan_3seed": {
+    "val_mae_mean": 11.061018,
+    "val_mae_sd": 0.587448,
+    "val_mae_kondisi_mean": 10.795943,
+    "val_mae_kondisi_sd": 0.560718,
+    "val_rmse_mean": 15.800261,
+    "val_rmse_sd": 0.158646,
+    "val_r2_mean": 0.690749,
+    "val_r2_sd": 0.006192
+  }
+}

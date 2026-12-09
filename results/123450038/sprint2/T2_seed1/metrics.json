@@ -1,0 +1,16 @@
+{
+  "metrik": {
+    "val_rmse": 17.158836,
+    "val_mae": 11.617191,
+    "val_mae_kondisi": 11.440853,
+    "val_r2": 0.635306
+  },
+  "seed": 1,
+  "varian": "T2",
+  "data_hash": "417c70ad079cdb5a",
+  "perangkat": "cpu laptop",
+  "model": "tl",
+  "n_val": 123,
+  "n_test": 0,
+  "durasi_detik": 244.037
+}

@@ -1,0 +1,141 @@
+
+$ C:\Python314\python.exe -m src.common.baseline --seed 1
+{"val_rmse": 0.928923, "val_mae": 0.764347, "val_r2": 0.99956} → results\baseline\metrics.json
+
+$ C:\Python314\python.exe C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\models\123450006\run.py --seed 1
+=============================================
+CNN REGRESSION - DEEP LEARNING
+NIM: 123450006
+Seed: 1
+=============================================
+Epoch 1/10 - Loss: 0.993980
+Epoch 2/10 - Loss: 0.952082
+Epoch 3/10 - Loss: 0.898610
+Epoch 4/10 - Loss: 0.803416
+Epoch 5/10 - Loss: 0.704646
+Epoch 6/10 - Loss: 0.544124
+Epoch 7/10 - Loss: 0.368411
+Epoch 8/10 - Loss: 0.177255
+Epoch 9/10 - Loss: 0.054267
+Epoch 10/10 - Loss: 0.033052
+{"val_rmse": 7.791568, "val_mae": 7.156537, "val_r2": 0.969047} → results\123450006\metrics.json
+
+PENGUJIAN CNN BERHASIL
+Prediksi: C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\results\123450006\pred_val.npy
+Durasi: 4.99 detik
+Membaca hasil: results\123450006\metrics.json
+
+$ C:\Python314\python.exe C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\models\123450038\run.py --seed 1
+=============================================
+TRANSFER LEARNING - REGRESSION
+NIM: 123450038
+Seed: 1
+=============================================
+Epoch 1/10 - Loss: 0.992007
+Epoch 2/10 - Loss: 0.947252
+Epoch 3/10 - Loss: 0.889411
+Epoch 4/10 - Loss: 0.791954
+Epoch 5/10 - Loss: 0.691587
+Epoch 6/10 - Loss: 0.529544
+Epoch 7/10 - Loss: 0.349168
+Epoch 8/10 - Loss: 0.155426
+Epoch 9/10 - Loss: 0.040102
+Epoch 10/10 - Loss: 0.032258
+{"val_rmse": 7.738433, "val_mae": 6.607798, "val_r2": 0.969468} → results\123450038\metrics.json
+
+PENGUJIAN TL BERHASIL
+Prediksi: C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\results\123450038\pred_val.npy
+Durasi: 4.76 detik
+Membaca hasil: results\123450038\metrics.json
+
+$ C:\Python314\python.exe C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\models\123450043\run.py --seed 1
+==================================================
+CAPSTONE DEEP LEARNING - MODEL RNN GRU
+NIM: 123450043
+Seed: 1
+==================================================
+
+DIMENSI DATA AWAL
+Training  : (216, 1, 8, 8)
+Validasi  : (24, 1, 8, 8)
+Testing   : Tidak tersedia
+
+KONFIGURASI GRU
+Input training : (216, 8, 8)
+Input validasi : (24, 8, 8)
+Sequence length: 8
+Input size     : 8
+Hidden size    : 48
+Epoch          : 5
+Batch size     : 16
+Output         : 1 nilai tinggi air (mm)
+
+Mulai training GRU...
+Epoch 1/5 - Loss: 11712.8614
+Epoch 2/5 - Loss: 11613.5418
+Epoch 3/5 - Loss: 11431.1900
+Epoch 4/5 - Loss: 11163.2122
+Epoch 5/5 - Loss: 10972.0506
+
+HASIL PREDIKSI
+Prediksi validasi: (24,)
+{"val_rmse": 91.498346, "val_mae": 80.071189, "val_r2": -3.268487} → results\123450043\metrics.json
+
+==================================================
+PENGUJIAN GRU BERHASIL
+==================================================
+NIM      : 123450043
+Model    : rnn
+Seed     : 1
+Prediksi : C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\results\123450043\pred_val.npy
+Metrics  : C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\results\123450043\metrics.json
+Durasi   : 4.5 detik
+Membaca hasil: results\123450043\metrics.json
+
+$ C:\Python314\python.exe C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\models\123450047\run.py --seed 1
+=======================================================
+CAPSTONE DEEP LEARNING - TRANSFORMER
+NIM: 123450047
+Seed: 1
+=======================================================
+
+BENTUK DATA
+Training : (216, 1, 8, 8)
+Target   : (216,)
+Validasi : (24, 1, 8, 8)
+
+KONFIGURASI TRANSFORMER
+Input channel : 1
+Ukuran citra  : (8, 8)
+Patch size    : 2
+Embedding     : 64
+Attention     : 4
+Encoder layer : 2
+Epoch 1/5 - Loss: 0.281620
+Epoch 2/5 - Loss: 0.037621
+Epoch 3/5 - Loss: 0.021623
+Epoch 4/5 - Loss: 0.026549
+Epoch 5/5 - Loss: 0.014062
+
+BENTUK OUTPUT
+Prediksi validasi: (24,)
+
+Prediksi validasi disimpan:
+C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\results\123450047\pred_val.npy
+{"val_rmse": 2.7965, "val_mae": 2.321453, "val_r2": 0.996013} → results\123450047\metrics.json
+
+=======================================================
+PENGUJIAN TRANSFORMER BERHASIL
+=======================================================
+NIM      : 123450047
+Model    : trf
+Seed     : 1
+Durasi   : 3.14 detik
+Prediksi : C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\results\123450047\pred_val.npy
+Metrics  : C:\Users\w11\workbench-workspace\capstone-simulasi-issue6\results\123450047\metrics.json
+Membaca hasil: results\123450047\metrics.json
+
+====================================
+INTEGRASI RUN_ALL BERHASIL
+====================================
+Laporan: reports\hasil_komparasi.md

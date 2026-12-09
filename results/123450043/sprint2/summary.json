@@ -1,0 +1,91 @@
+{
+  "ablation": [
+    {
+      "model": "rnn",
+      "seed": 1,
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 23.627,
+      "metrik": {
+        "val_mae": 10.963981628417969,
+        "val_mae_kondisi": 10.804096908569337,
+        "val_rmse": 15.235910415649414,
+        "val_r2": 0.7124655943498616
+      },
+      "augmentasi": false,
+      "epoch_terbaik": 11
+    },
+    {
+      "model": "rnn",
+      "seed": 1,
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 21.559,
+      "metrik": {
+        "val_mae": 13.194709777832031,
+        "val_mae_kondisi": 13.17417251586914,
+        "val_rmse": 16.018529891967773,
+        "val_r2": 0.6821674782669583
+      },
+      "augmentasi": true,
+      "epoch_terbaik": 23
+    }
+  ],
+  "final": [
+    {
+      "model": "rnn",
+      "seed": 1,
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 23.627,
+      "metrik": {
+        "val_mae": 10.963981628417969,
+        "val_mae_kondisi": 10.804096908569337,
+        "val_rmse": 15.235910415649414,
+        "val_r2": 0.7124655943498616
+      },
+      "augmentasi": false,
+      "epoch_terbaik": 11
+    },
+    {
+      "model": "rnn",
+      "seed": 2,
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 20.079,
+      "metrik": {
+        "val_mae": 12.387592315673828,
+        "val_mae_kondisi": 12.092421112060547,
+        "val_rmse": 18.616209030151367,
+        "val_r2": 0.5707251139511986
+      },
+      "augmentasi": false,
+      "epoch_terbaik": 12
+    },
+    {
+      "model": "rnn",
+      "seed": 3,
+      "data_hash": "417c70ad079cdb5a",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 18.57,
+      "metrik": {
+        "val_mae": 11.965049743652344,
+        "val_mae_kondisi": 11.580630645751953,
+        "val_rmse": 16.86252784729004,
+        "val_r2": 0.647792747483672
+      },
+      "augmentasi": false,
+      "epoch_terbaik": 12
+    }
+  ]
+}

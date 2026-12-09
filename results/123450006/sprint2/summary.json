@@ -1,0 +1,105 @@
+﻿{
+  "nim": "123450006",
+  "data_hash": "7a686d122351ef52",
+  "ablation_s0_vs_s1": [
+    {
+      "model": "cnn",
+      "varian": "S0_baseline",
+      "augmentasi_dan_wd": false,
+      "weight_decay": 0.0001,
+      "seed": 1,
+      "epoch_terbaik": 22,
+      "data_hash": "7a686d122351ef52",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 405.843,
+      "metrik": {
+        "val_mae": 13.980503,
+        "val_mae_kondisi": 13.697215,
+        "val_rmse": 19.081593,
+        "val_r2": 0.548994
+      }
+    },
+    {
+      "model": "cnn",
+      "varian": "S1_aug_wd",
+      "augmentasi_dan_wd": true,
+      "weight_decay": 0.001,
+      "seed": 1,
+      "epoch_terbaik": 28,
+      "data_hash": "7a686d122351ef52",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 562.302,
+      "metrik": {
+        "val_mae": 12.570091,
+        "val_mae_kondisi": 12.304234,
+        "val_rmse": 17.054716,
+        "val_r2": 0.639719
+      }
+    }
+  ],
+  "pemenang_varian": "S1_aug_wd",
+  "final_3_seeds": [
+    {
+      "model": "cnn",
+      "varian": "S1_aug_wd",
+      "augmentasi_dan_wd": true,
+      "weight_decay": 0.001,
+      "seed": 1,
+      "epoch_terbaik": 28,
+      "data_hash": "7a686d122351ef52",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 562.302,
+      "metrik": {
+        "val_mae": 12.570091,
+        "val_mae_kondisi": 12.304234,
+        "val_rmse": 17.054716,
+        "val_r2": 0.639719
+      }
+    },
+    {
+      "model": "cnn",
+      "varian": "S1_aug_wd",
+      "augmentasi_dan_wd": true,
+      "weight_decay": 0.001,
+      "seed": 2,
+      "epoch_terbaik": 23,
+      "data_hash": "7a686d122351ef52",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 554.571,
+      "metrik": {
+        "val_mae": 13.047154,
+        "val_mae_kondisi": 12.888439,
+        "val_rmse": 17.527313,
+        "val_r2": 0.619475
+      }
+    },
+    {
+      "model": "cnn",
+      "varian": "S1_aug_wd",
+      "augmentasi_dan_wd": true,
+      "weight_decay": 0.001,
+      "seed": 3,
+      "epoch_terbaik": 22,
+      "data_hash": "7a686d122351ef52",
+      "perangkat": "cpu laptop",
+      "n_val": 123,
+      "n_test": 0,
+      "durasi_detik": 625.191,
+      "metrik": {
+        "val_mae": 12.233098,
+        "val_mae_kondisi": 12.013328,
+        "val_rmse": 17.833792,
+        "val_r2": 0.606051
+      }
+    }
+  ]
+}
+

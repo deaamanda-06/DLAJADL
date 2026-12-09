@@ -127,3 +127,25 @@ python run_all.py
 ```
 
 Setelah proses selesai, hasil metrik masing-masing jalur akan tersimpan di folder `results/<nim>/metrics.json` dan tabel komparasi akhir dapat dilihat pada `reports/hasil_komparasi.md`.
+
+## Purwarupa B-min: Jalur Terpilih & Contoh Inferensi (Sprint 2)
+
+- **Jalur terpilih:** **RNN BiGRU (`models/123450043/`, varian `S0`)** → diekspor ke `results/purwarupa/model_terpilih.onnx` (`ekspor_onnx.py`, `inferensi.py`).
+- **Alasan pemilihan (akurasi + latensi/ukuran):**
+  - **Akurasi:** Pada data acuan Sprint 2 (`data/cropped_blok_mm/dataset.npz`, `data_hash: 417c70ad079cdb5a`), BiGRU `S0` mencapai `val_mae = 11.7722 ± 0.7311 mm` (`val_mae_kondisi = 11.4924 ± 0.6487 mm`) dari 3 seed — turun **45.17%** dibanding pembanding non-DL `N1` (`20.9598 ± 0.3896 mm`), dan hanya terpaut `~0.70 mm` dari jalur TL ResNet-18 (`10.7959 ± 0.5607 mm`).
+  - **Ukuran & Latensi CPU:** Berkas ONNX BiGRU hanya **355.35 KB** (jauh lebih ringkas daripada ResNet-18 yang ~42–43 MB) dengan latensi inferensi CPU **0.694 ms** per bingkai ROI `224×224` (ONNX Runtime `CPUExecutionProvider`), sangat aman untuk anggaran waktu meja (`500 ms`/frame).
+
+```bash
+# Jalankan inferensi purwarupa pada data validasi (termasuk opsi B-penuh ambang pompa 70 mm)
+python inferensi.py --ambang 70.0
+```
+
+**5 Contoh Inferensi Data Validasi (Blok 2 — bukan data uji):**
+
+| Kondisi | Berkas Frame | Label Asli (mm) | Prediksi ONNX (mm) | Galat Absolut (mm) | Status Pompa (B-penuh, $\ge 70$ mm) |
+|---:|---|---:|---:|---:|---|
+| 27 | `f001514.jpg` | 0.0 | 27.06 | 27.06 | `POMPA SIAP/NYALA` |
+| 50 | `f002716.jpg` | 25.0 | 21.39 | 3.61 | `POMPA SIAP/NYALA` |
+| 47 | `f002543.jpg` | 41.0 | 56.94 | 15.94 | `POMPA SIAP/NYALA` |
+| 39 | `f002139.jpg` | 70.0 | 73.67 | 3.67 | `MATIKAN POMPA` |
+| 49 | `f002640.jpg` | 98.0 | 73.52 | 24.48 | `MATIKAN POMPA` |
