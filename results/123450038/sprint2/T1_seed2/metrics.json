@@ -12,5 +12,6 @@
   "model": "tl",
   "n_val": 123,
   "n_test": 0,
-  "durasi_detik": 294.869
+  "durasi_detik": 294.869,
+  "satuan_target": "mm"
 }

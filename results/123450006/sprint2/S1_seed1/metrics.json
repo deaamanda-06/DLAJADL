@@ -5,7 +5,7 @@
   "weight_decay": 0.001,
   "seed": 1,
   "epoch_terbaik": 28,
-  "data_hash": "7a686d122351ef52",
+  "data_hash": "417c70ad079cdb5a",
   "perangkat": "cpu laptop",
   "n_val": 123,
   "n_test": 0,
@@ -15,5 +15,6 @@
     "val_mae_kondisi": 12.304234,
     "val_rmse": 17.054716,
     "val_r2": 0.639719
-  }
+  },
+  "satuan_target": "mm"
 }

@@ -1,14 +1,17 @@
 {
   "metrik": {
-    "val_rmse": 1.422946,
-    "val_mae": 1.017773,
-    "val_r2": 0.668485
+    "val_rmse": 15.903851,
+    "val_mae": 11.258918,
+    "val_mae_kondisi": 10.961715,
+    "val_r2": 0.686702
   },
   "seed": 1,
-  "data_hash": "3988fb57c56bfc12",
+  "varian": "T1 (ResNet-18)",
+  "data_hash": "417c70ad079cdb5a",
   "perangkat": "cpu laptop",
   "model": "tl",
-  "n_val": 45,
+  "n_val": 123,
   "n_test": 0,
-  "durasi_detik": 133.1
+  "durasi_detik": 218.505,
+  "satuan_target": "mm"
 }
