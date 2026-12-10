@@ -13,5 +13,6 @@
     "val_r2": 0.647792747483672
   },
   "augmentasi": false,
-  "epoch_terbaik": 12
+  "epoch_terbaik": 12,
+  "satuan_target": "mm"
 }

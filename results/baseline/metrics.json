@@ -1,14 +1,16 @@
 {
   "metrik": {
-    "val_rmse": 2.035888,
-    "val_mae": 1.789084,
-    "val_r2": 0.32137
+    "val_rmse": 28.414566,
+    "val_mae": 24.913335,
+    "val_r2": -8.1e-05,
+    "val_mae_kondisi": 24.817038
   },
   "seed": 1,
-  "data_hash": "3988fb57c56bfc12",
+  "data_hash": "417c70ad079cdb5a",
   "perangkat": "cpu laptop",
   "model": "baseline",
-  "n_val": 45,
+  "n_val": 123,
   "n_test": 0,
-  "durasi_detik": 2.4
+  "durasi_detik": 0.8,
+  "satuan_target": "mm"
 }

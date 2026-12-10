@@ -12,5 +12,6 @@
     "val_mae_kondisi": 21.08068,
     "val_rmse": 28.01341802477688,
     "val_r2": 0.02795757021871681
-  }
+  },
+  "satuan_target": "mm"
 }
